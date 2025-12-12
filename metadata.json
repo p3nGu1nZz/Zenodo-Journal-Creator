@@ -1,0 +1,5 @@
+{
+  "name": "Zenodo Journal Automator",
+  "description": "A tool to generate Python scripts for compiling Zenodo community proceedings into a single LaTeX journal volume.",
+  "requestFramePermissions": []
+}
